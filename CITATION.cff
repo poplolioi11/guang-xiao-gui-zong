@@ -1,10 +1,9 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "廣孝歸宗論(哈佛燕京圖書館 DRS 431236545,約 1870 年代刊本)轉錄 / Guang xiao gui zong lun: Transcription",
+  "title": "廣孝歸宗論（哈佛燕京圖書館 DRS 431236545，約 1870 年代刊本）轉錄 / Guang xiao gui zong lun: Transcription",
   "message": "If you use this dataset, cite this version and the source copy.",
-  "version": "0.2.0",
-  "date-released": "2026-11-23",
+  "version": "0.2.1",
   "authors": [
     {
       "family-names": "Chu",
@@ -12,9 +11,9 @@
       "orcid": "https://orcid.org/0009-0003-9738-6914"
     }
   ],
-  "url": "https://github.com/poplolioi11/guang-xiao-gui-zong/releases/tag/v0.2.0",
+  "url": "https://doi.org/10.5281/zenodo.24783239",
   "repository-code": "https://github.com/poplolioi11/guang-xiao-gui-zong",
-  "abstract": "Guang xiao gui zong lun is a Chinese Christian broadside attributed in the catalog to Alexander Williamson and dated there to the 1870s in Fuzhou. It quotes Confucius on filial piety and draws on duties to parents and rulers to argue that honoring God is the foundation of filial conduct. It illustrates divine beneficence through provisions such as food and clothing, then argues against turning to other deities or the Buddha for pardon. A study published by Academia Sinica quotes a matching opening passage from Williamson’s 1858 essay Lun xiao. This dataset transcribes the full broadside and records column locations for comparison across nineteenth-century print genres.\n\nThis dataset uses 1 fixed image from Harvard-Yenching Library DRS 431236545. The main text is transcribed from 1 page. The AI-reviewed JSON, TXT and TEI transcription retains 23 unresolved comparison items. Full human collation is outstanding.",
+  "abstract": "Format derivative of the fixed 0.2.0 Harvard-Yenching transcription. Adds a reading view and reversible indexes for 1 source frames and 25 unchanged units. Original JSON, TXT, TEI and review evidence are retained.",
   "keywords": [
     "宗教史",
     "History of Religion",
@@ -46,12 +45,20 @@
     "Religious ethics",
     "傳教印刷"
   ],
-  "doi": "10.5281/zenodo.24467248",
-  "identifiers": [
+  "doi": "10.5281/zenodo.24783239",
+  "references": [
     {
-      "type": "doi",
-      "value": "10.5281/zenodo.24467247",
-      "description": "Zenodo series DOI for all versions"
+      "type": "data",
+      "title": "廣孝歸宗論(DRS 431236545) / Guang xiao gui zong lun: Transcription Dataset",
+      "version": "0.2.0",
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914"
+        }
+      ],
+      "doi": "10.5281/zenodo.24467248"
     }
   ]
 }
