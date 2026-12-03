@@ -1,4 +1,4 @@
-# 廣孝歸宗論（DRS 431236545） / Guang xiao gui zong lun: Transcription Dataset
+# 廣孝歸宗論(哈佛燕京圖書館 DRS 431236545,約 1870 年代刊本)轉錄 / Guang xiao gui zong lun: Transcription
 
 底本為哈佛燕京圖書館藏本 DRS 431236545，索書號 RAREB TA 1682.5 94。館目將本文歸於韋廉臣（Alexander Williamson，1829–1890），估刊於 1870 年代福州。本幅未見明確刊記。 [館目](https://id.lib.harvard.edu/alma/990081241460203941/catalog) · [固定掃描](https://commons.wikimedia.org/w/index.php?title=File:Harvard_drs_431236545_%E5%BB%A3%E5%AD%9D%E6%AD%B8%E5%AE%97%E8%AB%96.pdf&oldid=1110643882) · [館藏 IIIF](https://iiif.lib.harvard.edu/manifests/view/drs:431236545)
 
@@ -34,3 +34,13 @@ Claude produced separate readings from the fixed images and reviewed 38 comparis
 曲宸宇（Chu, Chen-Yu）。2026。廣孝歸宗論（DRS 431236545） / Guang xiao gui zong lun: Transcription Dataset。v0.2.0。資料集。 [固定發行](https://github.com/poplolioi11/guang-xiao-gui-zong/releases/tag/v0.2.0) · [ORCID](https://orcid.org/0009-0003-9738-6914) · [版本 DOI](https://doi.org/10.5281/zenodo.24467248) · [系列 DOI](https://doi.org/10.5281/zenodo.24467247)
 
 `PACKAGE-SHA256SUMS.txt` 對應固定 v0.2.0 發行包。此頁與引用檔在 GitHub `main` 補列經公開讀回核對的 Zenodo DOI。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.2.0 收錄 1 幅的 AI 輔助轉錄及逐項校讀紀錄。
+
+檔案完整性請依 [v0.2.0 固定發行包](https://github.com/poplolioi11/guang-xiao-gui-zong/releases/tag/v0.2.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->
